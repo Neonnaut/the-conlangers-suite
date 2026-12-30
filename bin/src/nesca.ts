@@ -29,7 +29,7 @@ program
   .argument("<path>", "path to input file")
   .option("-m, --output_mode <mode>", "output mode", parse_mode, "word-list")
   .option("-s, --sort_words", "sort generated words", true)
-  .argument("--iw, --input_words <string>", "input words to transform")
+  .requiredOption("--iw, --input_words <string>", "input words to transform")
   .option("--id, --input_divider <string>", "divider between words", " ")
   .option("--od, --output_divider <string>", "divider between words", " ")
   .option("-e, --encoding <enc>", "what file encoding to use", parse_encoding, "utf8"
